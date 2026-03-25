@@ -1,25 +1,25 @@
 class Pat < Formula
   desc "cat for Parquet files"
   homepage "https://github.com/ebommes/pat"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ebommes/pat/releases/download/v0.1.0/pat-aarch64-apple-darwin.tar.xz"
-      sha256 "d69870a5590643576f92d701c77b9b15fa0a6deac29a4078379a13d51250445e"
+      url "https://github.com/ebommes/pat/releases/download/v0.2.0/pat-aarch64-apple-darwin.tar.xz"
+      sha256 "d4eea15310e0487179670d64677fc6b50aacaff881170a2c728062be49afcea1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ebommes/pat/releases/download/v0.1.0/pat-x86_64-apple-darwin.tar.xz"
-      sha256 "a6b891678514d659854c3ff275ce9aacd971f6a25d9bfaa39ca0f820800a6a13"
+      url "https://github.com/ebommes/pat/releases/download/v0.2.0/pat-x86_64-apple-darwin.tar.xz"
+      sha256 "9af55fb74e6c239c1447c641f133eecb903b24ffe6a7e12a01fc315ccf260a60"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ebommes/pat/releases/download/v0.1.0/pat-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8e8e34ee5598ebce84f8df888005319eeb6d17e14ae84409948c7ad39675b645"
+      url "https://github.com/ebommes/pat/releases/download/v0.2.0/pat-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e365c152f114910c0702ff49f1ffbd92e2c5dec298f4a1792216ed6525c6c972"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ebommes/pat/releases/download/v0.1.0/pat-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "51cd19ea4b1dfe369f7397583b030ead5c5b51618f1a006027873a513d5489f4"
+      url "https://github.com/ebommes/pat/releases/download/v0.2.0/pat-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "adec7b89a371d14cf46f4c1eb41f42f05184295597af39c35d3f66432fb4809f"
     end
   end
   license "MIT"
